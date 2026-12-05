@@ -3,7 +3,9 @@
 **Software Engineer · Full-Stack Web, Mobile Apps & Agentic AI Automation**
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-shauryamalhotra.in-2563EB?style=for-the-badge&logo=vercel&logoColor=white)](https://shauryamalhotra.in/)
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-develop4shaurya-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/develop4shaurya/)
+
 [![Email](https://img.shields.io/badge/Email-iamshauryamalhotra%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:iamshauryamalhotra@gmail.com)
 
 I'm a Software Engineer with **3 years of experience** delivering scalable, production-grade software across **mobile applications** (Flutter, React Native, Native Android), **full-stack web & SaaS platforms** (Next.js, React, NestJS, FastAPI, PostgreSQL), and **agentic AI automation systems** (LLM workflows, Hybrid RAG, voice agents, Playwright automation). Across **20+ client and product engagements**, I've handled end-to-end architecture, API design, performance optimization, production deployment, code reviews, and developer mentoring.
